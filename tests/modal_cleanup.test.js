@@ -59,6 +59,26 @@ test('index.html includes schedule modal and keeps booking selects', () => {
     assert.ok(html.includes('id="reviews-jsonld"'));
 });
 
+test('pricing config includes updated hotel and tour prices', () => {
+    const jsPath = path.join(__dirname, '..', 'script.js');
+    const js = fs.readFileSync(jsPath, 'utf8');
+
+    const idxTour = js.indexOf("id: 'tour-escuna-ilha-dos-frades'");
+    assert.ok(idxTour >= 0);
+    assert.ok(js.slice(idxTour, idxTour + 260).includes('basePrice: 160'));
+
+    assert.ok(js.includes("'Centro e regiões próximas': { reference: 184.53, promo: 140 }"));
+    assert.ok(js.includes("'Feras': { reference: 184.53, promo: 140 }"));
+    assert.ok(js.includes("'Fasano': { reference: 184.53, promo: 140 }"));
+    assert.ok(js.includes("'Wish Hotel': { reference: 184.53, promo: 140 }"));
+
+    const idxFeras = js.indexOf("id: 'hotel-feras'");
+    assert.ok(idxFeras >= 0);
+    assert.ok(js.slice(idxFeras, idxFeras + 220).includes('basePrice: 140'));
+
+    assert.ok(js.includes('A combinar'));
+});
+
 test('buildWhatsAppUrlForPhone encodes message and normalizes phone digits', () => {
     const message = 'Olá!\nDestino: Teste';
     const url = Script.buildWhatsAppUrlForPhone('55 (71) 99311-2215', message);

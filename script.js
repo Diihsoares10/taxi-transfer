@@ -197,7 +197,7 @@ document.addEventListener('DOMContentLoaded', function() {
     const destinationPrices = {
         'Hotéis próximos ao aeroporto': 60,
         'Região Rio Vermelho': 120,
-        'Centro e regiões próximas': 130,
+        'Centro e regiões próximas': 140,
         'Praia do Forte': 280,
         'Sauípe Resorts': 350,
         'Imbassaí': 300,
@@ -517,10 +517,12 @@ document.addEventListener('DOMContentLoaded', function() {
         'Região Rio Vermelho': { reference: 166.31, promo: 120 },
         'Ibis Rio Vermelho': { reference: 166.31, promo: 120 },
         'Mercury Rio Vermelho': { reference: 166.31, promo: 120 },
-        'Centro e regiões próximas': { reference: 184.53, promo: 130 },
-        'Feras': { reference: 184.53, promo: 130 },
-        'Fasano': { reference: 184.53, promo: 130 },
-        'Wish Hotel': { reference: 184.53, promo: 130 },
+        'Centro e regiões próximas': { reference: 184.53, promo: 140 },
+        'Feras': { reference: 184.53, promo: 140 },
+        'Fasano': { reference: 184.53, promo: 140 },
+        'Fasano Salvador': { reference: 184.53, promo: 140 },
+        'Wish Hotel': { reference: 184.53, promo: 140 },
+        'Wish Hotel da Bahia': { reference: 184.53, promo: 140 },
         'Praia do Forte': { reference: 376.88, promo: 280 },
         'Sauípe Resorts': { reference: 478.01, promo: 350 },
         'Imbassaí': { reference: 430.02, promo: 300 },
@@ -700,7 +702,7 @@ document.addEventListener('DOMContentLoaded', function() {
             id: 'hotel-feras',
             title: 'Feras',
             description: 'Atendimento para hospedagem no centro com deslocamento seguro.',
-            basePrice: 120,
+            basePrice: 140,
             availability: 'Atendimento 24h',
             location: 'Centro Histórico',
             type: 'hotel',
@@ -711,7 +713,7 @@ document.addEventListener('DOMContentLoaded', function() {
             id: 'hotel-fasano',
             title: 'Fasano',
             description: 'Serviço para hóspedes que buscam uma chegada mais exclusiva.',
-            basePrice: 120,
+            basePrice: 140,
             availability: 'Atendimento 24h',
             location: 'Centro Histórico',
             type: 'hotel',
@@ -722,7 +724,7 @@ document.addEventListener('DOMContentLoaded', function() {
             id: 'hotel-wish',
             title: 'Wish Hotel',
             description: 'Rota otimizada do aeroporto para a região central da cidade.',
-            basePrice: 120,
+            basePrice: 140,
             availability: 'Atendimento 24h',
             location: 'Campo Grande',
             type: 'hotel',
@@ -840,8 +842,8 @@ Um passeio completo para relaxar, explorar e se encantar! 😎🌴<br><br>
         {
             id: 'tour-escuna-ilha-dos-frades',
             title: 'Passeio de Escuna na Ilha dos Frades',
-            description: 'Passeio de escuna pelas ilhas: música, frutas e paradas paradisíacas. 🌴✨',
-            basePrice: 280,
+            description: 'Passeio de escuna pelas ilhas: música, frutas e paradas paradisíacas. 🌴✨ (R$ 160 por pessoa)',
+            basePrice: 160,
             availability: 'Sob consulta',
             location: 'Baía de Todos os Santos (Ilha dos Frades + Itaparica)',
             departure: 'Terminal Náutico',
@@ -1162,7 +1164,13 @@ Um dia perfeito entre ilhas paradisíacas, música e paisagens incríveis! 😎�
         }
 
         const basePair = getPricePairForName(currentDestination);
-        if (dailyPriceEl) dailyPriceEl.innerHTML = renderPriceDualFromPair(basePair.reference, basePair.promo, true);
+        if (dailyPriceEl) {
+            if (isCurrentToAirport) {
+                dailyPriceEl.textContent = 'A combinar';
+            } else {
+                dailyPriceEl.innerHTML = renderPriceDualFromPair(basePair.reference, basePair.promo, true);
+            }
+        }
         updateTotal(destinationPrices[currentDestination] || destinationPrices['Default']);
     }
 
@@ -1716,12 +1724,31 @@ Um dia perfeito entre ilhas paradisíacas, música e paisagens incríveis! 😎�
     // --- Mobile Menu ---
     const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
     const nav = document.querySelector('.nav');
-    if (mobileMenuBtn) {
-        mobileMenuBtn.addEventListener('click', () => {
-            nav.classList.toggle('active');
-            const icon = mobileMenuBtn.querySelector('i');
-            icon.classList.toggle('fa-bars');
-            icon.classList.toggle('fa-times');
+    function setMobileNavOpen(isOpen) {
+        if (!nav || !mobileMenuBtn) return;
+        nav.classList.toggle('active', Boolean(isOpen));
+        mobileMenuBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        const icon = mobileMenuBtn.querySelector('i');
+        if (icon) {
+            icon.classList.toggle('fa-bars', !isOpen);
+            icon.classList.toggle('fa-times', isOpen);
+        }
+        document.body.classList.toggle('nav-open', Boolean(isOpen));
+        if (isOpen) {
+            const firstLink = nav.querySelector('a, button');
+            if (firstLink && typeof firstLink.focus === 'function') firstLink.focus();
+        }
+    }
+    if (mobileMenuBtn && nav) {
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+        mobileMenuBtn.addEventListener('click', () => setMobileNavOpen(!nav.classList.contains('active')));
+        nav.addEventListener('click', (e) => {
+            const link = e && e.target && e.target.closest ? e.target.closest('.nav-link') : null;
+            if (link && nav.classList.contains('active')) setMobileNavOpen(false);
+        });
+        window.addEventListener('keydown', (e) => {
+            if (!e || e.key !== 'Escape') return;
+            if (nav.classList.contains('active')) setMobileNavOpen(false);
         });
     }
 
@@ -1826,6 +1853,10 @@ Um dia perfeito entre ilhas paradisíacas, música e paisagens incríveis! 😎�
     function updateScheduleResults() {
         if (!Calc) return;
         if (!scheduleTotalPriceEl) return;
+        if (scheduleTripType === 'CURRENT_TO_AIRPORT') {
+            scheduleTotalPriceEl.textContent = 'A combinar';
+            return;
+        }
         const guests = Calc.taxiPassengersFromInput(schedulePassengersInput ? schedulePassengersInput.value : '');
         if (!guests) {
             scheduleTotalPriceEl.innerHTML = renderPriceDualFromPair(0, 0);
@@ -2047,7 +2078,7 @@ Um dia perfeito entre ilhas paradisíacas, música e paisagens incríveis! 😎�
             const phone = schedulePhoneInput ? schedulePhoneInput.value.trim() : '';
             const datesStr = scheduleSelectedDates[0].toLocaleDateString('pt-BR');
             const scheduleTargetName = destinationName;
-            const priceLine = `*Tarifa:* ${formatReservationComparison(scheduleTargetName, guests)}`;
+            const priceLine = tripType === 'CURRENT_TO_AIRPORT' ? '*Tarifa:* A combinar' : `*Tarifa:* ${formatReservationComparison(scheduleTargetName, guests)}`;
             const tripLines = buildTripLines(tripType, originName, destinationName);
             const headerLines = [tripLines.trip, tripLines.origin, tripLines.destination, priceLine].filter(Boolean).join('\n');
 
@@ -2116,6 +2147,10 @@ Olá! Gostaria de agendar com esses dados.
             sharedSelection.selectedDates = Array.isArray(selectedDates) ? selectedDates.slice() : [];
         }
 
+        if (bookingTripType === 'CURRENT_TO_AIRPORT') {
+            if (totalPriceEl) totalPriceEl.textContent = 'A combinar';
+            return;
+        }
         const pair = getTotalPricePair(currentDestination, guests);
         if (totalPriceEl) {
             totalPriceEl.innerHTML = renderPriceDualFromPair(pair.reference, pair.promo);
@@ -2626,7 +2661,7 @@ Olá! Gostaria de agendar com esses dados.
             datesStr = selectedDates[0].toLocaleDateString('pt-BR');
         }
 
-        const totalValue = formatReservationComparison(destinationName, guestCount);
+        const totalValue = isCurrentToAirport ? 'A combinar' : formatReservationComparison(destinationName, guestCount);
         const tripLines = buildTripLines(tripType, originName, destinationName);
         const headerLines = [tripLines.trip, tripLines.origin, tripLines.destination].filter(Boolean).join('\n');
 
@@ -4215,15 +4250,15 @@ Olá! Gostaria de confirmar a disponibilidade para este agendamento.
             ? meta.isInterior
                 ? `<div class="extras-card__price extras-card__price--interior">
                         <div class="price-main">
-                            <span class="price-main__label">Valor</span>
+                            <span class="price-main__label">Valor do box</span>
                             <strong class="price-main__value">${escapeHtml(originalPrice)}</strong>
                         </div>
                         <div class="price-special">
                             <div class="price-special__header">
-                                <span class="price-special__label">Valor promocional</span>
+                                <span class="price-special__label">Agendamento antecipado</span>
                                 <strong class="price-special__value">${escapeHtml(promoPrice)}</strong>
                             </div>
-                            <p class="price-special__note">Válido somente para agendamentos antecipados.</p>
+                            <p class="price-special__note">Preço válido exclusivamente para agendamento antecipado.</p>
                         </div>
                     </div>`
                 : `<div class="extras-card__price"><span class="price-dual"><span class="price-dual__original">${escapeHtml(originalPrice)}</span><span class="price-dual__promo">${escapeHtml(promoPrice)}</span></span></div>`
@@ -4472,9 +4507,7 @@ Olá! Gostaria de confirmar a disponibilidade para este agendamento.
                         waLabel: `Falar no WhatsApp sobre ${item.title}`,
                         originalPrice: originalText,
                         promoPrice: promoText,
-                        isInterior: true,
-                        bookingDestination: item.title,
-                        bookingLabel: 'Agendar antecipado'
+                        isInterior: true
                     };
                     return cardHtml(item.title, description, pills, meta);
                 }

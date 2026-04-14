@@ -677,41 +677,6 @@ body {
     font-size: 0.9rem;
 }
 
-.extras-card__book {
-    margin-top: 12px;
-    width: 100%;
-    border: none;
-    border-radius: 12px;
-    background: linear-gradient(135deg, #25D366, #1fb85a);
-    color: #0D141C;
-    font-weight: 900;
-    padding: 12px 14px;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    cursor: pointer;
-    transition: transform 0.15s ease, box-shadow 0.25s ease, filter 0.25s ease;
-    box-shadow: 0 12px 22px rgba(37, 211, 102, 0.22);
-}
-
-.extras-card__book:hover,
-.extras-card__book:focus-visible {
-    outline: none;
-    transform: translateY(-1px);
-    filter: brightness(1.02);
-    box-shadow: 0 16px 26px rgba(37, 211, 102, 0.28);
-}
-
-.extras-card__book:active {
-    transform: translateY(0);
-    box-shadow: 0 10px 18px rgba(37, 211, 102, 0.22);
-}
-
-[data-theme="dark"] .extras-card__book {
-    color: #0D141C;
-}
-
 .extras-pill {
     display: inline-flex;
     align-items: center;
@@ -4496,6 +4461,103 @@ span.flatpickr-weekday {
 @media (max-width: 768px) {
     .theme-toggle {
         margin: 20px 0 0 0; /* Add margin in mobile menu */
+    }
+}
+
+@media (max-width: 768px) {
+    body.nav-open {
+        overflow: hidden;
+    }
+
+    [data-theme="dark"] .nav {
+        background-color: rgba(13, 20, 28, 0.96);
+        border-top: 1px solid rgba(255, 255, 255, 0.10);
+    }
+
+    .mobile-menu-btn {
+        width: 48px;
+        height: 48px;
+        border-radius: 12px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .mobile-menu-btn:active {
+        transform: translateY(1px);
+    }
+
+    .theme-toggle {
+        width: 48px;
+        height: 48px;
+    }
+
+    .nav-link {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 48px;
+        padding: 12px 14px;
+        border-radius: 14px;
+    }
+
+    .nav-link:active {
+        background: rgba(0, 102, 204, 0.10);
+    }
+
+    [data-theme="dark"] .nav-link:active {
+        background: rgba(255, 255, 255, 0.08);
+    }
+
+    .btn-contact {
+        min-height: 48px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        max-width: 360px;
+    }
+
+    input,
+    select,
+    textarea,
+    button {
+        font-size: 16px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea,
+    .reviews-form__control,
+    .sa-form__control,
+    .time-select select,
+    .time-select__input,
+    .sa-time__select {
+        min-height: 48px;
+    }
+
+    .cta-button,
+    .whatsapp-btn,
+    .transfer-card__summary-toggle,
+    .transfer-card__accordion-toggle,
+    .extras-toggle,
+    .extras-item,
+    .reviews-nav,
+    .location-btn,
+    .sa-form__icon-btn {
+        min-height: 48px;
+    }
+
+    .transfer-card__summary-toggle,
+    .transfer-card__accordion-toggle {
+        padding-top: 12px;
+        padding-bottom: 12px;
+    }
+
+    .whatsapp-btn {
+        padding-top: 12px;
+        padding-bottom: 12px;
     }
 }
 

@@ -44,3 +44,19 @@
 
 - Por cidade: nomes como "Ilheus", "Itabuna", "Jequie" etc.
 - Por CEP: o sistema tenta mapear prefixos (3 primeiros digitos) para as cidades cadastradas.
+
+## Local atual -> Aeroporto (tarifa a combinar)
+
+- Quando o trajeto selecionado for "Local atual -> Aeroporto", a interface exibe "A combinar" no lugar do valor.
+- A mesma regra e aplicada no resumo e na mensagem enviada ao WhatsApp para evitar confusao.
+
+## Atualizacao de preco (Escuna Ilha dos Frades)
+
+- Passeio de Escuna na Ilha dos Frades: R$ 160 por pessoa (atualizado a partir do valor anterior).
+
+## Padronizacao de precos (hoteis)
+
+- Definido o valor de agendamento de R$ 140 para:
+  - Hotel Fera (Feras)
+  - Hotel Fasano (Fasano / Fasano Salvador)
+  - Hotel Wish (Wish Hotel / Wish Hotel da Bahia)
