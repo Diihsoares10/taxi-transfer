@@ -1,0 +1,1041 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>71 Táxi Credenciado - Leo</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <!-- Flatpickr (Calendar) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+    <link rel="stylesheet" type="text/css" href="https://npmcdn.com/flatpickr/dist/themes/material_green.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">
+                <img src="img/taxi_credenciado.jpeg" alt="Táxi Credenciado" class="img-taxi"> 71 Táxi Credenciado
+            </div>
+            <nav class="nav">
+                <a href="#destinos" class="nav-link">Destinos</a>
+                <a href="#" id="about-link" class="nav-link">Sobre</a>
+                <a id="contact-whatsapp" href="https://wa.me/5571986606310?text=Ol%C3%A1%21%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20os%20passeios%20tur%C3%ADsticos%20na%20Bahia.%20Pode%20me%20ajudar%3F" target="_blank" rel="noopener noreferrer" class="nav-link btn-contact">Fale Comigo</a>
+                <button id="theme-toggle" class="theme-toggle" aria-label="Alternar Tema">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </nav>
+            <button class="mobile-menu-btn" aria-label="Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-slider">
+            <!-- Slide 1: Farol da Barra -->
+            <div class="slide active" style="background-image: url('img/farol_da_barra.jpg');"></div>
+            <!-- Slide 2: Mercado Modelo -->
+            <div class="slide" style="background-image: url('img/mercado_modelo.jpg');"></div>
+            <!-- Slide 3: Pelourinho -->
+            <div class="slide" style="background-image: url('img/pelorinho.jpg');"></div>
+            <!-- Slide 4: Farol de Itapuã -->
+            <div class="slide" style="background-image: url('img/farol_itapoa.jpg');"></div>
+            <!-- Slide 5: Cruz do Pascoal (Pelourinho) -->
+            <div class="slide" style="background-image: url('img/cruz_pelorinho.jpg');"></div>
+            
+            <div class="hero-overlay"></div>
+        </div>
+        
+        <div class="hero-content">
+            <span class="hero-subtitle">Bem-vindo à Bahia</span>
+            <h1>Descubra Salvador com Exclusividade</h1>
+            <p>Passeios personalizados, conforto premium e segurança para você e sua família.</p>
+            <div class="hero-buttons">
+                <a href="#destinos" class="cta-button primary">Ver Roteiros</a>
+                <a id="schedule-now" href="#contato" class="cta-button secondary">Agendar Agora</a>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <span>Role para baixo</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <main id="destinos" class="main-content">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Traslados do Aeroporto de Salvador</h2>
+                <p class="section-subtitle">Rotas promocionais para hotéis, resorts e regiões mais procuradas com valor cheio riscado e tarifa antecipada destacada.</p>
+            </div>
+            
+            <div class="cards-grid">
+                <!-- Card 1: Hoteis proximos ao aeroporto -->
+                <div class="card card--transfer-highlight" data-aos="fade-up" data-catalog-type="transfer" data-card-duration="12 a 20 min" data-card-hours="Saídas 24h conforme voo" data-card-departure="Aeroporto de Salvador (SSA)" data-card-long-description="Traslado privativo com embarque ágil no Aeroporto de Salvador para hotéis da região, com tarifa cheia x promocional e atendimento antecipado.">
+                    <div class="card-image card-image--carousel" data-carousel-id="transfer-aeroporto-hoteis-carousel" data-carousel-interval="2600">
+                        <div class="card-carousel" aria-label="Galeria de hotéis próximos ao aeroporto">
+                            <img class="card-carousel__slide is-active" src="https://www.wyndhamhotels.com/content/dam/property-images/en-us/hr/br/others/salvador/58582/58582_front_desk_1.jpg?downsize=720%3A%2A" alt="Wyndham Salvador Hangar Aeroporto" loading="lazy">
+                            <img class="card-carousel__slide" src="https://images.bestwestern.com/bwi/brochures/77125/photos/1024/28107990.jpg" alt="Best Western Salvador Hangar Aeroporto" loading="lazy">
+                            <img class="card-carousel__slide" src="https://resort.catussaba.com.br/wp-content/uploads/sites/2/2024/11/2-1020x600.jpg" alt="Catussaba Resort Hotel" loading="lazy">
+                            <img class="card-carousel__slide" src="https://www.granhotelstellamaris.com.br/conteudo/hot/001/gal/grd/000430.webp" alt="Gran Hotel Stella Maris" loading="lazy">
+                        </div>
+                        <div class="card-carousel__dots" aria-hidden="true">
+                            <span class="card-carousel__dot is-active"></span>
+                            <span class="card-carousel__dot"></span>
+                            <span class="card-carousel__dot"></span>
+                            <span class="card-carousel__dot"></span>
+                        </div>
+                        <div class="card-overlay">
+                            <span class="location-tag"><i class="fas fa-map-marker-alt"></i> Hotéis parceiros</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <span class="transfer-card__eyebrow">🚖✨ Transfer premium</span>
+                        <h3>Hotéis próximos ao aeroporto</h3>
+                        <div class="transfer-card__summary-wrap">
+                            <button type="button" class="transfer-card__summary-toggle" aria-expanded="false" aria-controls="transfer-summary-1">
+                                <span class="transfer-card__summary-toggle-text">Ver resumo</span>
+                                <span class="transfer-card__arrow" aria-hidden="true"><i class="fas fa-chevron-down"></i></span>
+                            </button>
+                            <div id="transfer-summary-1" class="transfer-card__summary" aria-hidden="true">
+                                <div class="transfer-card__summary-inner">
+                                    <p>Atendimento rápido para quem chega e quer seguir direto para a hospedagem, com tarifa antecipada reduzida e embarque organizado logo na saída do terminal.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="transfer-card__details">
+                            <div class="transfer-card__detail-block transfer-card__accordion">
+                                <button type="button" class="transfer-card__accordion-toggle" aria-expanded="false" aria-controls="transfer-atendemos-1">
+                                    <span class="transfer-card__label">📍 Atendemos</span>
+                                    <span class="transfer-card__arrow" aria-hidden="true"><i class="fas fa-chevron-down"></i></span>
+                                </button>
+                                <div id="transfer-atendemos-1" class="transfer-card__accordion-panel" aria-hidden="true">
+                                    <span class="transfer-card__value">Widhan, Best Western, Catussaba, Gran Stela Maris e Deville</span>
+                                </div>
+                            </div>
+                            <div class="transfer-card__detail-block">
+                                <span class="transfer-card__label">⏱️ Tempo médio</span>
+                                <span class="transfer-card__value">12 a 20 min</span>
+                            </div>
+                        </div>
+                        <div class="transfer-card__pricing" aria-label="Comparativo de valores">
+                            <span class="transfer-card__label">💰 Valores</span>
+                            <div class="transfer-card__price-grid">
+                                <div class="transfer-card__price-box">
+                                    <span class="transfer-card__price-kicker">Tarifa do box</span>
+                                    <strong class="transfer-card__price-original">R$ 72,84</strong>
+                                </div>
+                                <div class="transfer-card__price-box transfer-card__price-box--promo">
+                                    <span class="transfer-card__price-kicker">Agendamento antecipado</span>
+                                    <strong class="transfer-card__price-promo">R$ 60,00</strong>
+                                    <span class="transfer-card__price-badge">🔥 até 20% OFF</span>
+                                </div>
+                            </div>
+                            <div class="transfer-card__discount-note">
+                                <span aria-hidden="true">🔥</span>
+                                <span>20% OFF válido somente para agendamentos antecipados.</span>
+                            </div>
+                        </div>
+                        <button class="whatsapp-btn" data-destination="Hotéis próximos ao aeroporto" data-id="transfer-hoteis-aeroporto">
+                            <span>Agendar Táxi</span> <i class="fab fa-whatsapp"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 2: Regiao Rio Vermelho -->
+                <div class="card card--transfer-highlight" data-aos="fade-up" data-aos-delay="100" data-catalog-type="transfer" data-card-duration="35 a 45 min" data-card-hours="Saídas 24h conforme voo" data-card-departure="Aeroporto de Salvador (SSA)" data-card-long-description="Transfer com recepção no desembarque e valor promocional para Ibis e Mercury Rio Vermelho, ideal para quem quer chegar à orla com conforto.">
+                    <div class="card-image card-image--carousel" data-carousel-id="transfer-rio-vermelho-carousel" data-carousel-interval="2700">
+                        <div class="card-carousel" aria-label="Galeria de hotéis atendidos no Rio Vermelho">
+                            <img class="card-carousel__slide is-active" src="https://www.ahstatic.com/photos/5173_ho_00_p_1024x768.jpg" alt="ibis Salvador Rio Vermelho" loading="lazy">
+                            <img class="card-carousel__slide" src="https://www.ahstatic.com/photos/5182_ho_00_p_1024x768.jpg" alt="Mercure Salvador Rio Vermelho" loading="lazy">
+                            <img class="card-carousel__slide" src="https://www.ahstatic.com/photos/5173_ho_01_p_1024x768.jpg" alt="Área externa do ibis Salvador Rio Vermelho" loading="lazy">
+                            <img class="card-carousel__slide" src="https://www.ahstatic.com/photos/5182_ho_01_p_1024x768.jpg" alt="Vista do Mercure Salvador Rio Vermelho" loading="lazy">
+                        </div>
+                        <div class="card-carousel__dots" aria-hidden="true">
+                            <span class="card-carousel__dot is-active"></span>
+                            <span class="card-carousel__dot"></span>
+                            <span class="card-carousel__dot"></span>
+                            <span class="card-carousel__dot"></span>
+                        </div>
+                        <div class="card-overlay">
+                            <span class="location-tag"><i class="fas fa-map-marker-alt"></i> Rio Vermelho</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <span class="transfer-card__eyebrow">🚖✨ Rota urbana</span>
+                        <h3>Região Rio Vermelho</h3>
+                        <div class="transfer-card__summary-wrap">
+                            <button type="button" class="transfer-card__summary-toggle" aria-expanded="false" aria-controls="transfer-summary-2">
+                                <span class="transfer-card__summary-toggle-text">Ver resumo</span>
+                                <span class="transfer-card__arrow" aria-hidden="true"><i class="fas fa-chevron-down"></i></span>
+                            </button>
+                            <div id="transfer-summary-2" class="transfer-card__summary" aria-hidden="true">
+                                <div class="transfer-card__summary-inner">
+                                    <p>Rota pensada para hóspedes da orla boêmia que preferem sair com tudo combinado, sem surpresa no valor e com motorista aguardando na chegada.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="transfer-card__details">
+                            <div class="transfer-card__detail-block transfer-card__accordion">
+                                <button type="button" class="transfer-card__accordion-toggle" aria-expanded="false" aria-controls="transfer-atendemos-2">
+                                    <span class="transfer-card__label">📍 Atendemos</span>
+                                    <span class="transfer-card__arrow" aria-hidden="true"><i class="fas fa-chevron-down"></i></span>
+                                </button>
+                                <div id="transfer-atendemos-2" class="transfer-card__accordion-panel" aria-hidden="true">
+                                    <span class="transfer-card__value">Ibis e Mercury Rio Vermelho</span>
+                                </div>
+                            </div>
+                            <div class="transfer-card__detail-block">
+                                <span class="transfer-card__label">⏱️ Tempo médio</span>
+                                <span class="transfer-card__value">35 a 45 min</span>
+                            </div>
+                        </div>
+                        <div class="transfer-card__pricing" aria-label="Comparativo de valores">
+                            <span class="transfer-card__label">💰 Valores</span>
+                            <div class="transfer-card__price-grid">
+                                <div class="transfer-card__price-box">
+                                    <span class="transfer-card__price-kicker">Tarifa do box</span>
+                                    <strong class="transfer-card__price-original">R$ 166,31</strong>
+                                </div>
+                                <div class="transfer-card__price-box transfer-card__price-box--promo">
+                                    <span class="transfer-card__price-kicker">Agendamento antecipado</span>
+                                    <strong class="transfer-card__price-promo">R$ 120,00</strong>
+                                    <span class="transfer-card__price-badge">🔥 até 20% OFF</span>
+                                </div>
+                            </div>
+                            <div class="transfer-card__discount-note">
+                                <span aria-hidden="true">🔥</span>
+                                <span>20% OFF válido somente para agendamentos antecipados.</span>
+                            </div>
+                        </div>
+                        <button class="whatsapp-btn" data-destination="Região Rio Vermelho" data-id="transfer-rio-vermelho">
+                            <span>Agendar Táxi</span> <i class="fab fa-whatsapp"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 3: Centro e regioes proximas -->
+                <div class="card card--transfer-highlight" data-aos="fade-up" data-aos-delay="150" data-catalog-type="transfer" data-card-duration="40 a 55 min" data-card-hours="Saídas 24h conforme voo" data-card-departure="Aeroporto de Salvador (SSA)" data-card-long-description="Traslado para a região central com embarque assistido, bagagem acomodada e valor promocional para reservas feitas antes da chegada.">
+                    <div class="card-image card-image--carousel" data-carousel-id="transfer-centro-carousel" data-carousel-interval="2800">
+                        <div class="card-carousel" aria-label="Galeria de hotéis atendidos na região central">
+                            <img class="card-carousel__slide is-active" src="img/fasano-hotel.jpg" alt="Fasano Hotel" loading="lazy">
+                            <img class="card-carousel__slide" src="img/wish-hotal.jpg" alt="Wish Hotel" loading="lazy">
+                            <img class="card-carousel__slide" src="img/hotel-feras.webp" alt="Hotel Fera Palace" loading="lazy">
+                        </div>
+                        <div class="card-carousel__dots" aria-hidden="true">
+                            <span class="card-carousel__dot is-active"></span>
+                            <span class="card-carousel__dot"></span>
+                            <span class="card-carousel__dot"></span>
+                        </div>
+                        <div class="card-overlay">
+                            <span class="location-tag"><i class="fas fa-map-marker-alt"></i> Centro de Salvador</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <span class="transfer-card__eyebrow">🚖✨ Rota urbana</span>
+                        <h3>Centro e regiões próximas</h3>
+                        <div class="transfer-card__summary-wrap">
+                            <button type="button" class="transfer-card__summary-toggle" aria-expanded="false" aria-controls="transfer-summary-3">
+                                <span class="transfer-card__summary-toggle-text">Ver resumo</span>
+                                <span class="transfer-card__arrow" aria-hidden="true"><i class="fas fa-chevron-down"></i></span>
+                            </button>
+                            <div id="transfer-summary-3" class="transfer-card__summary" aria-hidden="true">
+                                <div class="transfer-card__summary-inner">
+                                    <p>Serviço indicado para quem vai se hospedar ou se reunir no centro, com rota otimizada, tarifa antecipada reduzida e atendimento mais confortável desde o desembarque.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="transfer-card__details">
+                            <div class="transfer-card__detail-block transfer-card__accordion">
+                                <button type="button" class="transfer-card__accordion-toggle" aria-expanded="false" aria-controls="transfer-atendemos-3">
+                                    <span class="transfer-card__label">📍 Atendemos</span>
+                                    <span class="transfer-card__arrow" aria-hidden="true"><i class="fas fa-chevron-down"></i></span>
+                                </button>
+                                <div id="transfer-atendemos-3" class="transfer-card__accordion-panel" aria-hidden="true">
+                                    <span class="transfer-card__value">Feras, Fasano e Wish Hotel</span>
+                                </div>
+                            </div>
+                            <div class="transfer-card__detail-block">
+                                <span class="transfer-card__label">⏱️ Tempo médio</span>
+                                <span class="transfer-card__value">40 a 55 min</span>
+                            </div>
+                        </div>
+                        <div class="transfer-card__pricing" aria-label="Comparativo de valores">
+                            <span class="transfer-card__label">💰 Valores</span>
+                            <div class="transfer-card__price-grid">
+                                <div class="transfer-card__price-box">
+                                    <span class="transfer-card__price-kicker">Tarifa no local</span>
+                                    <strong class="transfer-card__price-original">R$ 184,53</strong>
+                                </div>
+                                <div class="transfer-card__price-box transfer-card__price-box--promo">
+                                    <span class="transfer-card__price-kicker">Agendamento antecipado</span>
+                                    <strong class="transfer-card__price-promo">R$ 130,00</strong>
+                                    <span class="transfer-card__price-badge">🔥 até 25% OFF</span>
+                                </div>
+                            </div>
+                            <div class="transfer-card__discount-note">
+                                <span aria-hidden="true">🔥</span>
+                                <span>25% OFF válido somente para agendamentos antecipados.</span>
+                            </div>
+                        </div>
+                        <button class="whatsapp-btn" data-destination="Centro e regiões próximas" data-id="transfer-centro">
+                            <span>Agendar Táxi</span> <i class="fab fa-whatsapp"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 4: Praia do Forte -->
+                <div class="card card--transfer-highlight" data-aos="fade-up" data-aos-delay="200" data-catalog-type="transfer" data-card-duration="1h+" data-card-hours="Saídas 24h sob reserva" data-card-departure="Aeroporto de Salvador (SSA)" data-card-long-description="Traslado privativo até Praia do Forte com atendimento antecipado, tarifa promocional confirmada e percurso direto para pousadas, hotéis e vila.">
+                    <div class="card-image card-image--carousel" data-carousel-id="transfer-praia-do-forte-carousel" data-carousel-interval="2900">
+                        <div class="card-carousel" aria-label="Galeria de hospedagens em Praia do Forte">
+                            <img class="card-carousel__slide is-active" src="https://www.portodalua.com.br/images/Promocoes_preia_do_forte.jpg" alt="Pousada Porto da Lua em Praia do Forte" loading="lazy">
+                            <img class="card-carousel__slide" src="https://www.portodalua.com.br/images/Hotel_Quarto_Praia_do_fotre.jpeg" alt="Quarto de hospedagem em Praia do Forte" loading="lazy">
+                            <img class="card-carousel__slide" src="https://assets.tivolihotels.com/image/upload/q_auto%2Cf_auto%2Cc_limit%2Cw_1045/media/minor/tivoli/images/hotels/tepf/spa/topimage1920x1000/tepf_anantara-spa-capa.jpg" alt="Tivoli Ecoresort Praia do Forte" loading="lazy">
+                        </div>
+                        <div class="card-carousel__dots" aria-hidden="true">
+                            <span class="card-carousel__dot is-active"></span>
+                            <span class="card-carousel__dot"></span>
+                            <span class="card-carousel__dot"></span>
+                        </div>
+                        <div class="card-overlay">
+                            <span class="location-tag"><i class="fas fa-map-marker-alt"></i> Praia do Forte</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <span class="transfer-card__eyebrow">🚖✨ Litoral Norte</span>
+                        <h3>Praia do Forte</h3>
+                        <div class="transfer-card__summary-wrap">
+                            <button type="button" class="transfer-card__summary-toggle" aria-expanded="false" aria-controls="transfer-summary-4">
+                                <span class="transfer-card__summary-toggle-text">Ver resumo</span>
+                                <span class="transfer-card__arrow" aria-hidden="true"><i class="fas fa-chevron-down"></i></span>
+                            </button>
+                            <div id="transfer-summary-4" class="transfer-card__summary" aria-hidden="true">
+                                <div class="transfer-card__summary-inner">
+                                    <p>Vila charmosa a 65 km da capital, com trajeto direto, valor fechado antes da viagem e atendimento pensado para pousadas, hotéis e casas da região.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="transfer-card__details">
+                            <div class="transfer-card__detail-block transfer-card__accordion">
+                                <button type="button" class="transfer-card__accordion-toggle" aria-expanded="false" aria-controls="transfer-atendemos-4">
+                                    <span class="transfer-card__label">📍 Atendemos</span>
+                                    <span class="transfer-card__arrow" aria-hidden="true"><i class="fas fa-chevron-down"></i></span>
+                                </button>
+                                <div id="transfer-atendemos-4" class="transfer-card__accordion-panel" aria-hidden="true">
+                                    <span class="transfer-card__value">Hotéis, pousadas e endereços da vila</span>
+                                </div>
+                            </div>
+                            <div class="transfer-card__detail-block">
+                                <span class="transfer-card__label">⏱️ Tempo de viagem</span>
+                                <span class="transfer-card__value">aproximadamente 1h+</span>
+                            </div>
+                        </div>
+                        <div class="transfer-card__pricing" aria-label="Comparativo de valores">
+                            <span class="transfer-card__label">💰 Valores</span>
+                            <div class="transfer-card__price-grid">
+                                <div class="transfer-card__price-box">
+                                    <span class="transfer-card__price-kicker">Tarifa do box</span>
+                                    <strong class="transfer-card__price-original">R$ 376,88</strong>
+                                </div>
+                                <div class="transfer-card__price-box transfer-card__price-box--promo">
+                                    <span class="transfer-card__price-kicker">Agendamento antecipado</span>
+                                    <strong class="transfer-card__price-promo">R$ 280,00</strong>
+                                    <span class="transfer-card__price-badge">🔥 até 25% OFF</span>
+                                </div>
+                            </div>
+                            <div class="transfer-card__discount-note">
+                                <span aria-hidden="true">🔥</span>
+                                <span>25% OFF válido somente para agendamentos antecipados.</span>
+                            </div>
+                        </div>
+                        <button class="whatsapp-btn" data-destination="Praia do Forte" data-id="transfer-praia-do-forte">
+                            <span>Agendar Táxi</span> <i class="fab fa-whatsapp"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 5: Sauipe Resorts -->
+                <div class="card card--transfer-highlight" data-aos="fade-up" data-catalog-type="transfer" data-card-duration="1h35 a 1h50" data-card-hours="Saídas 24h sob reserva" data-card-departure="Aeroporto de Salvador (SSA)" data-card-long-description="Transfer antecipado para Sauípe Resorts com percurso privativo, tarifa promocional e atendimento para famílias, casais e grupos.">
+                    <div class="card-image card-image--carousel" data-carousel-id="transfer-sauipe-carousel" data-carousel-interval="2800">
+                        <div class="card-carousel" aria-label="Galeria de resorts em Costa do Sauípe">
+                            <img class="card-carousel__slide is-active" src="https://static.wixstatic.com/media/3d66b1_0c50055ed7894b9381cb1c28833d080f~mv2.jpg/v1/fill/w_1184%2Ch_666%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/3d66b1_0c50055ed7894b9381cb1c28833d080f~mv2.jpg" alt="Vista geral da Costa do Sauípe" loading="lazy">
+                            <img class="card-carousel__slide" src="https://static.wixstatic.com/media/3d66b1_757761c256ae454f8da1ea0b4ad16a54~mv2.jpg/v1/crop/x_182%2Cy_0%2Cw_3637%2Ch_3000/fill/w_337%2Ch_278%2Cal_c%2Cq_80%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/piscina-sauipe-resort-grand-premium%20%283%29.jpg" alt="Sauípe Brisa Grand Premium" loading="lazy">
+                            <img class="card-carousel__slide" src="https://static.wixstatic.com/media/3d66b1_335c90fa354041d3bbc5b2c45015c8aa~mv2.jpg/v1/crop/x_326%2Cy_0%2Cw_2749%2Ch_2268/fill/w_337%2Ch_278%2Cal_c%2Cq_80%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/aereas-sauipe-resort-sol-grand-premium%20%285%29.jpg" alt="Sauípe Sol Grand Premium" loading="lazy">
+                            <img class="card-carousel__slide" src="https://static.wixstatic.com/media/3d66b1_d7d424369346452ba888ea892fc8374c~mv2.jpg/v1/crop/x_0%2Cy_853%2Cw_3354%2Ch_2767/fill/w_337%2Ch_278%2Cal_c%2Cq_80%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/aereas-sauipe-resorts-ala-terra%20%20%283%29.jpg" alt="Sauípe Terra Resort" loading="lazy">
+                        </div>
+                        <div class="card-carousel__dots" aria-hidden="true">
+                            <span class="card-carousel__dot is-active"></span>
+                            <span class="card-carousel__dot"></span>
+                            <span class="card-carousel__dot"></span>
+                            <span class="card-carousel__dot"></span>
+                        </div>
+                        <div class="card-overlay">
+                            <span class="location-tag"><i class="fas fa-map-marker-alt"></i> Costa do Sauípe</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <span class="transfer-card__eyebrow">🚖✨ Resort premium</span>
+                        <h3>Sauípe Resorts</h3>
+                        <div class="transfer-card__summary-wrap">
+                            <button type="button" class="transfer-card__summary-toggle" aria-expanded="false" aria-controls="transfer-summary-5">
+                                <span class="transfer-card__summary-toggle-text">Ver resumo</span>
+                                <span class="transfer-card__arrow" aria-hidden="true"><i class="fas fa-chevron-down"></i></span>
+                            </button>
+                            <div id="transfer-summary-5" class="transfer-card__summary" aria-hidden="true">
+                                <div class="transfer-card__summary-inner">
+                                    <p>Os resorts ficam a cerca de 93 km, então reservar antes garante valor fechado, saída organizada e um trajeto bem mais tranquilo até o complexo.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="transfer-card__details">
+                            <div class="transfer-card__detail-block transfer-card__accordion">
+                                <button type="button" class="transfer-card__accordion-toggle" aria-expanded="false" aria-controls="transfer-atendemos-5">
+                                    <span class="transfer-card__label">📍 Atendemos</span>
+                                    <span class="transfer-card__arrow" aria-hidden="true"><i class="fas fa-chevron-down"></i></span>
+                                </button>
+                                <div id="transfer-atendemos-5" class="transfer-card__accordion-panel" aria-hidden="true">
+                                    <span class="transfer-card__value">Sauípe Brisa, Sauípe Sol, Sauípe Premium e resorts da região</span>
+                                </div>
+                            </div>
+                            <div class="transfer-card__detail-block">
+                                <span class="transfer-card__label">⏱️ Tempo médio</span>
+                                <span class="transfer-card__value">1h35 a 1h50</span>
+                            </div>
+                        </div>
+                        <div class="transfer-card__pricing" aria-label="Comparativo de valores">
+                            <span class="transfer-card__label">💰 Valores</span>
+                            <div class="transfer-card__price-grid">
+                                <div class="transfer-card__price-box">
+                                    <span class="transfer-card__price-kicker">Tarifa do box</span>
+                                    <strong class="transfer-card__price-original">R$ 478,01</strong>
+                                </div>
+                                <div class="transfer-card__price-box transfer-card__price-box--promo">
+                                    <span class="transfer-card__price-kicker">Agendamento antecipado</span>
+                                    <strong class="transfer-card__price-promo">R$ 350,00</strong>
+                                    <span class="transfer-card__price-badge">🔥 até 25% OFF</span>
+                                </div>
+                            </div>
+                            <div class="transfer-card__discount-note">
+                                <span aria-hidden="true">🔥</span>
+                                <span>25% OFF válido somente para agendamentos antecipados.</span>
+                            </div>
+                        </div>
+                        <button class="whatsapp-btn" data-destination="Sauípe Resorts" data-id="transfer-sauipe">
+                            <span>Agendar Táxi</span> <i class="fab fa-whatsapp"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 6: Imbassai -->
+                <div class="card card--transfer-highlight" data-aos="fade-up" data-aos-delay="100" data-catalog-type="transfer" data-card-duration="1h25 a 1h40" data-card-hours="Saídas 24h sob reserva" data-card-departure="Aeroporto de Salvador (SSA)" data-card-long-description="Traslado para Imbassaí com tarifa antecipada, atendimento porta a porta e embarque organizado logo após o desembarque.">
+                    <div class="card-image card-image--carousel" data-carousel-id="transfer-imbassai-carousel" data-carousel-interval="2850">
+                        <div class="card-carousel" aria-label="Galeria de hospedagens em Imbassaí">
+                            <img class="card-carousel__slide is-active" src="https://www.capituimbassai.com/cache/img/pousada-capitu-hotel-24006-380-380-crop.jpeg?q=1741250024" alt="Pousada Capitù em Imbassaí" loading="lazy">
+                            <img class="card-carousel__slide" src="https://www.capituimbassai.com/cache/img/pousada-capitu-plage-23833-380-380-crop.jpeg?q=1741250024" alt="Praia de Imbassaí" loading="lazy">
+                            <img class="card-carousel__slide" src="https://www.capituimbassai.com/cache/img/pousada-capitu-riviere-23876-380-380-crop.jpeg?q=1741250024" alt="Rio de Imbassaí" loading="lazy">
+                            <img class="card-carousel__slide" src="https://vilangelim.com.br/wp-content/uploads/elementor/thumbs/Pousada-Vilangelim-Jardim-rd8y2zz0t5jbghm10iwguw42h2yz5mzscbdc72buvk.webp" alt="Vilangelim Eco Pousada em Imbassaí" loading="lazy">
+                        </div>
+                        <div class="card-carousel__dots" aria-hidden="true">
+                            <span class="card-carousel__dot is-active"></span>
+                            <span class="card-carousel__dot"></span>
+                            <span class="card-carousel__dot"></span>
+                            <span class="card-carousel__dot"></span>
+                        </div>
+                        <div class="card-overlay">
+                            <span class="location-tag"><i class="fas fa-map-marker-alt"></i> Imbassaí</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <span class="transfer-card__eyebrow">🚖✨ Reserva antecipada</span>
+                        <h3>Imbassaí</h3>
+                        <div class="transfer-card__summary-wrap">
+                            <button type="button" class="transfer-card__summary-toggle" aria-expanded="false" aria-controls="transfer-summary-6">
+                                <span class="transfer-card__summary-toggle-text">Ver resumo</span>
+                                <span class="transfer-card__arrow" aria-hidden="true"><i class="fas fa-chevron-down"></i></span>
+                            </button>
+                            <div id="transfer-summary-6" class="transfer-card__summary" aria-hidden="true">
+                                <div class="transfer-card__summary-inner">
+                                    <p>Rota indicada para resorts, pousadas e casas de temporada, com atendimento porta a porta, embarque assistido e desconto real para quem agenda Táxi.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="transfer-card__details">
+                            <div class="transfer-card__detail-block transfer-card__accordion">
+                                <button type="button" class="transfer-card__accordion-toggle" aria-expanded="false" aria-controls="transfer-atendemos-6">
+                                    <span class="transfer-card__label">📍 Atendemos</span>
+                                    <span class="transfer-card__arrow" aria-hidden="true"><i class="fas fa-chevron-down"></i></span>
+                                </button>
+                                <div id="transfer-atendemos-6" class="transfer-card__accordion-panel" aria-hidden="true">
+                                    <span class="transfer-card__value">Resorts, pousadas e casas de temporada</span>
+                                </div>
+                            </div>
+                            <div class="transfer-card__detail-block">
+                                <span class="transfer-card__label">⏱️ Tempo médio</span>
+                                <span class="transfer-card__value">1h25 a 1h40</span>
+                            </div>
+                        </div>
+                        <div class="transfer-card__pricing" aria-label="Comparativo de valores">
+                            <span class="transfer-card__label">💰 Valores</span>
+                            <div class="transfer-card__price-grid">
+                                <div class="transfer-card__price-box">
+                                    <span class="transfer-card__price-kicker">Tarifa do box</span>
+                                    <strong class="transfer-card__price-original">R$ 430,02</strong>
+                                </div>
+                                <div class="transfer-card__price-box transfer-card__price-box--promo">
+                                    <span class="transfer-card__price-kicker">Agendamento antecipado</span>
+                                    <strong class="transfer-card__price-promo">R$ 300,00</strong>
+                                    <span class="transfer-card__price-badge">🔥 até 25% OFF</span>
+                                </div>
+                            </div>
+                            <div class="transfer-card__discount-note">
+                                <span aria-hidden="true">🔥</span>
+                                <span>25% OFF válido somente para agendamentos antecipados.</span>
+                            </div>
+                        </div>
+                        <button class="whatsapp-btn" data-destination="Imbassaí" data-id="transfer-imbassai">
+                            <span>Agendar Táxi</span> <i class="fab fa-whatsapp"></i>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="extras-section" id="opcoes-adicionais">
+                <div class="extras-top">
+                    <div>
+                        <h3 class="extras-title">Opções adicionais</h3>
+                        <p class="extras-subtitle">Ilhas, hotéis e extras para completar sua experiência.</p>
+                    </div>
+                    <button id="extras-toggle" type="button" class="cta-button primary extras-toggle">Explorar</button>
+                </div>
+
+                <div id="extras-modal" class="extras-modal" aria-hidden="true">
+                    <div class="extras-modal-header">
+                        <div class="extras-modal-heading">
+                            <h3>Catálogo Complementar</h3>
+                            <p>Selecione uma opção no menu para ver os detalhes.</p>
+                        </div>
+                        <button id="extras-close" type="button" class="extras-close" aria-label="Fechar">&times;</button>
+                    </div>
+
+                    <div class="extras-modal-body">
+                        <div class="extras-sidebar" role="tablist" aria-label="Opções">
+                            <button type="button" class="extras-item is-active" data-extras="passeios">Passeios</button>
+                            <button type="button" class="extras-item" data-extras="hoteis">Hotéis e Resort</button>
+                            <button type="button" class="extras-item" data-extras="transfers">Transfers</button>
+                            <button type="button" class="extras-item" data-extras="interior">Interior da Bahia</button>
+                            
+                        </div>
+
+                        <div class="extras-panel" role="region" aria-live="polite">
+                            <div id="extras-state" class="extras-state" style="display:none;"></div>
+                            <div id="extras-content" class="extras-scroll"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <section id="depoimentos" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Avaliações do Google</h2>
+                <p class="section-subtitle">Depoimentos reais de clientes publicados no Google Maps.</p>
+            </div>
+
+            <div class="reviews-hero">
+                <div class="reviews-hero__left">
+                    <div class="reviews-hero__title" id="reviews-place">Táxi do Léo</div>
+                    <div class="reviews-hero__meta">
+                        <div class="reviews-hero__stars" id="reviews-stars" aria-label="Avaliação"></div>
+                        <div class="reviews-hero__rating" id="reviews-rating">—</div>
+                        <div class="reviews-hero__count" id="reviews-count">—</div>
+                        <div class="reviews-hero__badge" id="reviews-recommend" aria-label="Percentual de recomendação"></div>
+                    </div>
+                </div>
+                <div class="reviews-hero__right">
+                    <a id="reviews-open-google" class="cta-button secondary" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/place/T%C3%A1xi+do+L%C3%A9o+-+Credenciado+do+Aeroporto+de+Salvador+-+Pr.+Gago+Coutinho+-+Aeroporto,+Salvador+-+BA,+41510-971/data=!4m2!3m1!1s0x8d57f523320766df:0x5b4808da77f095e2!17m2!4m1!1e3!18m1!1e1?utm_source=mstt_1&entry=gps&coh=192189&g_ep=CAESBzI1LjQ5LjYYACCenQoqfiw5NDI2NzcyNyw5NDI3NTQwNyw5NDI5MjE5NSw5NDI5OTUzMiw5NDI4NDUwMiw5NDI4MDU3Niw5NDIwNzM5NCw5NDIwNzUwNiw5NDIwODUwNiw5NDIxODY1Myw5NDIyOTgzOSw5NDI4MDgyNyw5NDI3NTE2OCw5NDI3OTYxOUICQlI%3D&skid=b44ead62-b9c1-438a-a1cc-61347cd76e10" aria-label="Abrir avaliações no Google Maps">
+                        <i class="fab fa-google" aria-hidden="true"></i> Ver no Google
+                    </a>
+                    <div class="reviews-controls" aria-label="Navegação de avaliações">
+                        <button type="button" class="reviews-nav" id="reviews-prev" aria-label="Avaliação anterior"><i class="fas fa-chevron-left" aria-hidden="true"></i></button>
+                        <button type="button" class="reviews-nav" id="reviews-next" aria-label="Próxima avaliação"><i class="fas fa-chevron-right" aria-hidden="true"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div id="reviews-track" class="testimonials-track" aria-label="Avaliações reais do Google"></div>
+            <div class="reviews-more" id="reviews-more" aria-hidden="true">
+                <button type="button" class="cta-button secondary" id="reviews-load-more">Carregar mais</button>
+            </div>
+
+            <div class="reviews-form" aria-label="Formulário de avaliação">
+                <div class="reviews-form__header">
+                    <h3 class="reviews-form__title">Deixe sua avaliação / sugestão</h3>
+                    <p class="reviews-form__subtitle">Sua avaliação / sugestão será enviada para nossa equipe.</p>
+                </div>
+                <form id="site-review-form" class="reviews-form__form">
+                    <div class="reviews-form__row">
+                        <div class="reviews-form__group">
+                            <label class="reviews-form__label" for="site-review-name">Nome *</label>
+                            <input id="site-review-name" class="reviews-form__control" type="text" autocomplete="name" required placeholder="Seu nome" />
+                        </div>
+                        <div class="reviews-form__group">
+                            <label class="reviews-form__label" for="site-review-date">Data *</label>
+                            <input id="site-review-date" class="reviews-form__control" type="date" required />
+                        </div>
+                    </div>
+                    
+                        <div class="reviews-form__group">
+                            <label class="reviews-form__label" for="site-review-title">Título *</label>
+                            <input id="site-review-title" class="reviews-form__control" type="text" required placeholder="Ex: Atendimento excelente" />
+                        </div>
+                        <div class="reviews-form__row">
+                        <div class="reviews-form__group">
+                            <label class="reviews-form__label">Nota *</label>
+                            <div class="reviews-form__stars" role="radiogroup" aria-label="Nota de 1 a 5 estrelas">
+                                <button type="button" class="reviews-form__star" data-star="1" aria-label="1 estrela"><i class="far fa-star" aria-hidden="true"></i></button>
+                                <button type="button" class="reviews-form__star" data-star="2" aria-label="2 estrelas"><i class="far fa-star" aria-hidden="true"></i></button>
+                                <button type="button" class="reviews-form__star" data-star="3" aria-label="3 estrelas"><i class="far fa-star" aria-hidden="true"></i></button>
+                                <button type="button" class="reviews-form__star" data-star="4" aria-label="4 estrelas"><i class="far fa-star" aria-hidden="true"></i></button>
+                                <button type="button" class="reviews-form__star" data-star="5" aria-label="5 estrelas"><i class="far fa-star" aria-hidden="true"></i></button>
+                            </div>
+                            <input id="site-review-rating" type="hidden" required value="" />
+                        </div>
+                    </div>
+                    <div class="reviews-form__group">
+                        <label class="reviews-form__label" for="site-review-body">Descrição *</label>
+                        <textarea id="site-review-body" class="reviews-form__control reviews-form__control--textarea" required rows="4" placeholder="Conte como foi sua experiência"></textarea>
+                    </div>
+                    <div class="reviews-form__actions">
+                        <button type="submit" class="cta-button primary" id="site-review-submit">Enviar</button>
+                    </div>
+                    <div class="reviews-form__note" id="site-review-note" aria-live="polite"></div>
+                </form>
+                <div id="reviews-admin" class="reviews-admin" aria-hidden="true">
+                    <div class="reviews-admin__header">
+                        <div>
+                            <div class="reviews-admin__title">Moderação</div>
+                            <div class="reviews-admin__subtitle">Abra esta área com #moderar no final da URL.</div>
+                        </div>
+                        <button type="button" class="cta-button secondary" id="reviews-export">Exportar JSON</button>
+                    </div>
+                    <div id="reviews-pending" class="reviews-admin__list" aria-label="Avaliações pendentes"></div>
+                </div>
+                <div id="pricing-report" class="pricing-report" aria-hidden="true">
+                    <div class="pricing-report__header">
+                        <div>
+                            <div class="pricing-report__title">Reajustes de hotéis</div>
+                            <div class="pricing-report__subtitle">Abra esta área com #pricing no final da URL. Cole sua lista e clique em “Analisar”.</div>
+                        </div>
+                        <div class="pricing-report__actions">
+                            <button type="button" class="cta-button secondary" id="pricing-export-csv">Exportar CSV</button>
+                            <button type="button" class="cta-button secondary" id="pricing-export-json">Exportar JSON</button>
+                        </div>
+                    </div>
+                    <div class="pricing-report__grid">
+                        <div class="pricing-report__input">
+                            <label class="reviews-form__label" for="pricing-input">Lista de reajustes</label>
+                            <textarea id="pricing-input" class="reviews-form__control reviews-form__control--textarea" rows="8" placeholder="Ex:\nHotel X | R$ 1.200,00 -> R$ 1.350,00\nHotel Y; 980,00; 890,00"></textarea>
+                            <div class="pricing-report__input-actions">
+                                <button type="button" class="cta-button primary" id="pricing-analyze">Analisar</button>
+                                <button type="button" class="cta-button secondary" id="pricing-clear">Limpar</button>
+                            </div>
+                            <div id="pricing-errors" class="pricing-report__errors" aria-live="polite"></div>
+                        </div>
+                        <div class="pricing-report__summary" aria-label="Resumo">
+                            <div class="pricing-kpi">
+                                <div class="pricing-kpi__label">Total</div>
+                                <div class="pricing-kpi__value" id="pricing-kpi-total">—</div>
+                            </div>
+                            <div class="pricing-kpi">
+                                <div class="pricing-kpi__label">Aumentos</div>
+                                <div class="pricing-kpi__value" id="pricing-kpi-up">—</div>
+                            </div>
+                            <div class="pricing-kpi">
+                                <div class="pricing-kpi__label">Descontos</div>
+                                <div class="pricing-kpi__value" id="pricing-kpi-down">—</div>
+                            </div>
+                            <div class="pricing-kpi">
+                                <div class="pricing-kpi__label">Impacto total</div>
+                                <div class="pricing-kpi__value" id="pricing-kpi-impact">—</div>
+                            </div>
+                            <div class="pricing-kpi">
+                                <div class="pricing-kpi__label">Média aumentos</div>
+                                <div class="pricing-kpi__value" id="pricing-kpi-up-avg">—</div>
+                            </div>
+                            <div class="pricing-kpi">
+                                <div class="pricing-kpi__label">Média descontos</div>
+                                <div class="pricing-kpi__value" id="pricing-kpi-down-avg">—</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="pricing-report__charts" aria-label="Gráficos">
+                        <div class="pricing-chart">
+                            <div class="pricing-chart__title">Histograma: variação percentual</div>
+                            <canvas id="pricing-hist" class="pricing-canvas" height="220"></canvas>
+                        </div>
+                        <div class="pricing-chart">
+                            <div class="pricing-chart__title">Dispersão: original vs. novo</div>
+                            <canvas id="pricing-scatter" class="pricing-canvas" height="220"></canvas>
+                        </div>
+                    </div>
+                    <div class="pricing-report__table-wrap">
+                        <div class="pricing-report__table-title">Tabela detalhada</div>
+                        <div class="pricing-table-scroll" role="region" aria-label="Tabela de reajustes" tabindex="0">
+                            <table class="pricing-table">
+                                <thead>
+                                    <tr>
+                                        <th>Hotel</th>
+                                        <th>Original</th>
+                                        <th>Novo</th>
+                                        <th>Mudança</th>
+                                        <th>Variação</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="pricing-table-body"></tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="pricing-report__exec">
+                        <div class="pricing-report__exec-header">
+                            <div class="pricing-report__table-title">Relatório executivo</div>
+                            <button type="button" class="cta-button secondary" id="pricing-copy-exec">Copiar</button>
+                        </div>
+                        <div id="pricing-exec" class="pricing-exec" aria-live="polite"></div>
+                    </div>
+                </div>
+            </div>
+            <script id="reviews-seed" type="application/json">{"placeName":"Táxi do Léo - Credenciado do Aeroporto de Salvador","placeUrl":"https://www.google.com/maps/place/T%C3%A1xi+do+L%C3%A9o+-+Credenciado+do+Aeroporto+de+Salvador+-+Pr.+Gago+Coutinho+-+Aeroporto,+Salvador+-+BA,+41510-971/data=!4m2!3m1!1s0x8d57f523320766df:0x5b4808da77f095e2!17m2!4m1!1e3!18m1!1e1?utm_source=mstt_1&entry=gps&coh=192189&g_ep=CAESBzI1LjQ5LjYYACCenQoqfiw5NDI2NzcyNyw5NDI3NTQwNyw5NDI5MjE5NSw5NDI5OTUzMiw5NDI4NDUwMiw5NDI4MDU3Niw5NDIwNzM5NCw5NDIwNzUwNiw5NDIwODUwNiw5NDIxODY1Myw5NDIyOTgzOSw5NDI4MDgyNyw5NDI3NTE2OCw5NDI3OTYxOUICQlI%3D&skid=b44ead62-b9c1-438a-a1cc-61347cd76e10","rating":0,"totalReviews":0,"reviews":[]}</script>
+            <script id="reviews-jsonld" type="application/ld+json"></script>
+        </div>
+    </section>
+    
+    <footer id="contato" class="footer">
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <i class="fas fa-taxi"></i>
+                <span>Leo Táxi Turismo</span>
+            </div>
+            <p class="footer-desc">Sua melhor opção de transporte turístico na Bahia. Conforto, segurança e pontualidade.</p>
+            <div class="social-links">
+                <a href="https://www.instagram.com/leotaxireceptivo.salvador?igsh=OWk4OXRoczBreGFm" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.google.com/maps/place/T%C3%A1xi+do+L%C3%A9o+-+Credenciado+do+Aeroporto+de+Salvador+-+Pr.+Gago+Coutinho+-+Aeroporto,+Salvador+-+BA,+41510-971/data=!4m2!3m1!1s0x8d57f523320766df:0x5b4808da77f095e2!17m2!4m1!1e3!18m1!1e1?utm_source=mstt_1&entry=gps&coh=192189&g_ep=CAESBzI1LjQ5LjYYACCenQoqfiw5NDI2NzcyNyw5NDI3NTQwNyw5NDI5MjE5NSw5NDI5OTUzMiw5NDI4NDUwMiw5NDI4MDU3Niw5NDIwNzM5NCw5NDIwNzUwNiw5NDIwODUwNiw5NDIxODY1Myw5NDIyOTgzOSw5NDI4MDgyNyw5NDI3NTE2OCw5NDI3OTYxOUICQlI%3D&skid=b44ead62-b9c1-438a-a1cc-61347cd76e10" target="_blank" rel="noopener noreferrer" aria-label="Google Maps"><i class="fas fa-map-location-dot"></i></a>
+                <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            </div>
+            <div class="copyright">
+                &copy; 2026 Leo Táxi Turismo. Todos os direitos reservados.
+            </div>
+        </div>
+    </footer>
+
+    <div id="toast" class="toast">
+        <i class="fab fa-whatsapp"></i>
+        <span>Redirecionando para o WhatsApp...</span>
+    </div>
+
+    <!-- Modal de Reserva -->
+    <div id="booking-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-header">
+                <img src="img/taxi_credenciado.jpeg" alt="Táxi Credenciado" class="modal-logo">
+                <div>
+                    <h2>Reserva de Táxi</h2>
+                    <p id="modal-destination-title">Destino Selecionado</p>
+                </div>
+            </div>
+            
+            <form id="booking-form">
+                <!-- Seção 1: Calendário -->
+                <div class="form-section">
+                    <fieldset id="booking-trip-type" class="form-group trip-type">
+                        <legend>Tipo de trajeto *</legend>
+                        <label class="trip-option">
+                            <input type="radio" name="booking-trip" value="AIRPORT_TO_DESTINATION" checked>
+                            Aeroporto → Destino
+                        </label>
+                        <label class="trip-option">
+                            <input type="radio" name="booking-trip" value="CURRENT_TO_AIRPORT">
+                            Local atual → Aeroporto
+                        </label>
+                    </fieldset>
+                    <div id="booking-pickup-container" class="form-group" aria-hidden="true">
+                        <label for="booking-pickup-address">Local atual *</label>
+                        <div class="address-input-row">
+                            <input type="text" id="booking-pickup-address" list="booking-addresses" placeholder="Digite seu endereço">
+                            <button type="button" id="booking-use-location" class="location-btn" aria-label="Usar localização atual">
+                                <i class="fas fa-location-crosshairs" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                        <datalist id="booking-addresses"></datalist>
+                    </div>
+                    <div class="date-header">
+                        <label for="booking-date">Selecione a Data:</label>
+                    </div>
+
+                    <div class="calendar-container">
+                        <input type="text" id="booking-date" placeholder="Toque para escolher..." required readonly>
+                    </div>
+
+                    <div id="booking-time-container" class="time-step-container" style="display:none; margin-top: 14px;" aria-hidden="true">
+                        <label for="booking-time">Horário da reserva *</label>
+                        <div class="time-select">
+                            <span class="time-select__icon" aria-hidden="true"><i class="far fa-clock"></i></span>
+                            <select id="booking-time" required aria-describedby="booking-time-hint">
+                                <option value="">Selecione um horário</option>
+                            </select>
+                            <span class="time-select__chevron" aria-hidden="true"><i class="fas fa-chevron-down"></i></span>
+                        </div>
+                        <p id="booking-time-hint" class="time-step-container__hint">Horários disponíveis em intervalos de 30 minutos.</p>
+                        <div id="booking-hotel-info" class="hotel-info-card" aria-hidden="true"></div>
+                    </div>
+
+                    <!-- Conteúdo escondido -->
+                    <div id="details-content" class="details-content"></div>
+
+                    <p class="price-info">Tarifa fixa por reserva (até 4 passageiros): <span id="daily-price"><span class="price-dual price-dual--compact"><span class="price-dual__original">R$ 0,00</span><span class="price-dual__promo">R$ 0,00</span></span></span></p>
+                </div>
+
+                <!-- Seção 2: Dados do Cliente -->
+                <div class="form-section customer-details">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="first-name">Nome *</label>
+                            <input type="text" id="first-name" required placeholder="Seu nome">
+                        </div>
+                        <div class="form-group">
+                            <label for="last-name">Sobrenome *</label>
+                            <input type="text" id="last-name" required placeholder="Seu sobrenome">
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="booking-passengers">Passageiros (1 a 4 por reserva) *</label>
+                        <input type="number" id="booking-passengers" min="1" max="4" required placeholder="Ex: 2">
+                        <p class="form-helper">O valor não muda entre 1 e 4 passageiros: a tarifa é fixa por reserva.</p>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="booking-phone">Telefone *</label>
+                        <input type="tel" id="booking-phone" required inputmode="tel" autocomplete="tel" placeholder="(71) 99999-9999">
+                        <div id="booking-phone-error" class="form-error" role="alert" aria-live="polite"></div>
+                    </div>
+                </div>
+
+                <!-- Resumo e Ação -->
+                <div class="modal-footer">
+                    <div class="summary">
+                        <p>Tarifa fixa da reserva: <strong id="total-price"><span class="price-dual"><span class="price-dual__original">R$ 0,00</span><span class="price-dual__sep"></span><span class="price-dual__promo">R$ 0,00</span></span></strong></p>
+                        <small>*Valor fixo por reserva para até 4 passageiros, sujeito à confirmação final.</small>
+                    </div>
+                    <button type="submit" class="cta-button primary full-width">
+                        <i class="fab fa-whatsapp"></i> Confirmar no WhatsApp
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div id="sa-modal" class="sa-modal" aria-hidden="true">
+        <div class="sa-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="sa-title" aria-describedby="sa-subtitle" tabindex="-1">
+            <button type="button" id="sa-close" class="sa-modal__close" aria-label="Fechar">&times;</button>
+            <div class="sa-modal__header">
+                <img src="img/taxi_credenciado.jpeg" alt="Táxi Credenciado" class="modal-logo">
+                <div>
+                    <h2 id="sa-title" class="sa-modal__title">Reserva Rápida de Táxi</h2>
+                    <p id="sa-subtitle" class="sa-modal__subtitle">Informe os dados para solicitar no WhatsApp</p>
+                </div>
+            </div>
+
+            <form id="sa-form" class="sa-form">
+                <div class="sa-form__section">
+                    <fieldset id="sa-trip-type" class="sa-form__group sa-trip">
+                        <legend class="sa-trip__legend">Tipo de trajeto *</legend>
+                        <label class="sa-trip__option">
+                            <input class="sa-trip__radio" type="radio" name="sa-trip" value="AIRPORT_TO_DESTINATION" checked>
+                            <span class="sa-trip__text">Aeroporto → Destino</span>
+                        </label>
+                        <label class="sa-trip__option">
+                            <input class="sa-trip__radio" type="radio" name="sa-trip" value="CURRENT_TO_AIRPORT">
+                            <span class="sa-trip__text">Local atual → Aeroporto</span>
+                        </label>
+                    </fieldset>
+
+                    <div id="sa-destination-group" class="sa-form__group sa-destination" aria-hidden="false">
+                        <label class="sa-form__label" for="sa-destination-type">Destino *</label>
+                        <select id="sa-destination-type" class="sa-form__control sa-form__control--select" required>
+                            <option value="" disabled selected>Selecione...</option>
+                            <option value="Hotel">Hotel</option>
+                            <option value="Rodoviária">Rodoviária</option>
+                            <option value="Centro Histórico">Centro Histórico</option>
+                            <option value="Outro">Outro</option>
+                        </select>
+                    </div>
+
+                    <div id="sa-destination-other-group" class="sa-form__group sa-destination__other" aria-hidden="true">
+                        <label class="sa-form__label" for="sa-destination-other">Digite o destino *</label>
+                        <div class="sa-form__inline">
+                            <input type="text" id="sa-destination-other" class="sa-form__control" list="sa-addresses" placeholder="Ex: Rua, bairro, ponto de referência">
+                            <button type="button" id="sa-use-location" class="sa-form__icon-btn" aria-label="Usar localização atual">
+                                <i class="fas fa-location-crosshairs" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                        <datalist id="sa-addresses"></datalist>
+                    </div>
+
+                    <div id="sa-hotel-group" class="sa-form__group sa-destination__hotel" aria-hidden="true">
+                        <label class="sa-form__label" for="sa-hotel">Selecione o hotel *</label>
+                        <select id="sa-hotel" class="sa-form__control sa-form__control--select">
+                            <option value="" disabled selected>Selecione...</option>
+                        </select>
+                        <div id="sa-hotel-error" class="sa-form__error" role="alert" aria-live="polite"></div>
+                    </div>
+
+                    <div id="sa-origin-group" class="sa-form__group sa-origin" aria-hidden="true">
+                        <label class="sa-form__label" for="sa-origin">Seu local atual *</label>
+                        <div class="sa-form__inline">
+                            <input type="text" id="sa-origin" class="sa-form__control" list="sa-addresses" placeholder="Digite seu endereço">
+                            <button type="button" id="sa-origin-use-location" class="sa-form__icon-btn" aria-label="Usar localização atual">
+                                <i class="fas fa-location-crosshairs" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sa-form__row">
+                    <div class="sa-form__group">
+                        <label class="sa-form__label" for="sa-date">Data *</label>
+                        <input type="text" id="sa-date" class="sa-form__control sa-form__control--calendar" placeholder="Toque para escolher..." required readonly>
+                    </div>
+                </div>
+
+                <div id="sa-time-group" class="sa-form__group sa-time" aria-hidden="true">
+                    <label class="sa-form__label" for="sa-time">Horário da reserva *</label>
+                    <div class="sa-time__select">
+                        <span class="sa-time__icon" aria-hidden="true"><i class="far fa-clock"></i></span>
+                        <select id="sa-time" class="sa-form__control sa-form__control--select" required aria-describedby="sa-time-hint">
+                            <option value="">Selecione um horário</option>
+                        </select>
+                        <span class="sa-time__chevron" aria-hidden="true"><i class="fas fa-chevron-down"></i></span>
+                    </div>
+                    <p id="sa-time-hint" class="sa-time__hint">Horários disponíveis em intervalos de 30 minutos.</p>
+                </div>
+
+                <div class="sa-form__row">
+                    <div class="sa-form__group">
+                        <label class="sa-form__label" for="sa-first-name">Nome *</label>
+                        <input type="text" id="sa-first-name" class="sa-form__control" required placeholder="Seu nome">
+                    </div>
+                    <div class="sa-form__group">
+                        <label class="sa-form__label" for="sa-last-name">Sobrenome *</label>
+                        <input type="text" id="sa-last-name" class="sa-form__control" required placeholder="Seu sobrenome">
+                    </div>
+                </div>
+
+                <div class="sa-form__section">
+                    <div class="sa-form__group">
+                        <label class="sa-form__label" for="sa-passengers">Passageiros (1 a 4 por reserva) *</label>
+                        <input type="number" id="sa-passengers" class="sa-form__control" min="1" max="4" required placeholder="Ex: 3">
+                        <p class="sa-form__helper">A tarifa permanece a mesma para reservas com 1, 2, 3 ou 4 passageiros.</p>
+                    </div>
+
+                    <div class="sa-form__group">
+                        <label class="sa-form__label" for="sa-phone">Telefone *</label>
+                        <input type="tel" id="sa-phone" class="sa-form__control" required inputmode="tel" autocomplete="tel" aria-describedby="sa-phone-error" placeholder="(71) 99999-9999">
+                        <div id="sa-phone-error" class="sa-form__error" role="alert" aria-live="polite"></div>
+                    </div>
+                </div>
+
+                <div class="sa-form__footer">
+                    <div class="sa-form__summary">
+                        <p>Tarifa fixa da reserva: <strong id="sa-total-price"><span class="price-dual"><span class="price-dual__original">R$ 0,00</span><span class="price-dual__sep"></span><span class="price-dual__promo">R$ 0,00</span></span></strong></p>
+                        <small>*Valor fixo por reserva para até 4 passageiros, sujeito à confirmação final.</small>
+                    </div>
+                    <button type="submit" class="sa-form__submit">
+                        <i class="fab fa-whatsapp" aria-hidden="true"></i> Enviar Agendamento
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal de Detalhes -->
+    <div id="details-modal" class="modal" aria-hidden="true" style="z-index: 3000;">
+        <div class="modal-content details-content">
+            <span class="close-modal details-close">&times;</span>
+            <div class="modal-header">
+                <img src="img/taxi_credenciado.jpeg" alt="Táxi Credenciado" class="modal-logo">
+                <div>
+                    <h2 id="details-title">Detalhes</h2>
+                    <p id="details-subtitle">Informações completas</p>
+                </div>
+            </div>
+            <div id="details-body" class="details-body"></div>
+        </div>
+    </div>
+
+
+<div id="leo-modal" class="leo-modal" aria-hidden="true">
+  <div class="leo-modal-conteudo" role="dialog" aria-modal="true" aria-labelledby="leo-modal-title" aria-describedby="leo-modal-desc" tabindex="-1">
+
+    <button type="button" class="leo-fechar" aria-label="Fechar">&times;</button>
+
+    <div class="leo-container">
+
+      <!-- IMAGEM -->
+      <div class="leo-img">
+        <img src="img/Motorista de táxi no aeroporto.png" alt="Motorista de táxi">
+      </div>
+
+      <!-- TEXTO -->
+      <div class="leo-texto">
+
+       <h2 id="leo-modal-title">Olá, eu sou o Léo! 🚖😄</h2> 
+       
+       <p id="leo-modal-desc"> Trabalho desde os 11 anos, começando como empacotador e construindo minha trajetória com muito esforço. Ao longo dos anos, passei por diversas funções: fui vendedor, supervisor de vendas e cheguei à gerência de supermercados e delicatessens. </p> 
+       
+       <p> Após a pandemia e, principalmente, com o nascimento da minha filha, decidi que era hora de mudar de vida. Queria algo que me fizesse feliz de verdade… e percebi que o que eu mais gostava era simples: conversar, dirigir e conhecer pessoas. Foi assim que comecei no táxi. Depois de 3 anos na pista, entendi que podia ir além — e dei mais um passo: formei um grupo com 10 motoristas parceiros, todos comprometidos com qualidade, segurança e bom atendimento. Hoje, somos táxis credenciados no aeroporto, prontos para receber e levar com conforto todos que chegam à nossa maravilhosa cidade — seja a passeio ou a trabalho (porque nem só de férias vive o turista, né? rs 😄). Seja bem-vindo! Sua viagem começa com a gente 🚖✨ </p>
+
+        <!-- CARDS -->
+        <div class="leo-destaques">
+
+          <div class="leo-card">
+            <span>🚖</span>
+            <h4>Conforto</h4>
+            <p>Veículo limpo e climatizado.</p>
+          </div>
+
+          <div class="leo-card">
+            <span>🌴</span>
+            <h4>Turismo</h4>
+            <p>Roteiros pelos melhores pontos.</p>
+          </div>
+
+          <div class="leo-card">
+            <span>⭐</span>
+            <h4>Experiência</h4>
+            <p>Atendimento diferenciado.</p>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr@4.6.13/dist/flatpickr.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr@4.6.13/dist/l10n/pt.js"></script>
+    <script src="modal_cleanup.js"></script>
+    <script src="calc.js"></script>
+    <script src="script.js"></script>
+<script src="texto_detalhes.js"></script>
+</body>
+</html>
